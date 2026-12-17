@@ -2,6 +2,8 @@
 
 Marks a Unity Editor window with a label and a colour, so that several checkouts of the same project open at once can be told apart.
 
+![The badge on the Unity main toolbar, next to its settings window](Documentation~/screenshot.png)
+
 When it is on, it can show:
 
 - a badge with a label on the main toolbar,
