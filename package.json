@@ -1,0 +1,22 @@
+{
+  "name": "com.cavaliergamestudios.editor-instance-badge",
+  "version": "1.0.0",
+  "displayName": "Editor Instance Badge",
+  "description": "Marks a Unity Editor window with a label and a colour, so several checkouts of the same project open at once can be told apart. Opt-in per checkout: it does nothing until it is turned on in Tools > Editor Instance Badge.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": {
+    "name": "Cavalier Game Studios"
+  },
+  "keywords": [
+    "editor",
+    "toolbar",
+    "checkout",
+    "workflow"
+  ],
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0"
+  }
+}
